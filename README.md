@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is Kevin and I'm a full-time Information Systems student at Uppsala University, from Sweden, building web apps and practical tools from scratch.</p>
+<p align="left">My name is Kevin and I'm a full-time Information Systems student at Uppsala University, from Sweden, building web apps and practical tools from scratch. Currently working on improving AI powered workflows</p>
 
 ###
 
