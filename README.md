@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ Creating bugs since 2019 <br>🚀 Founder & full-stack developer behind Nationsmaten.se (1,600+ monthly active users) <br>📚 Exploring full-stack web dev, database structure, and AI-assisted prototypes <br>🎯 Goals: Having a solid grasp of systems planning, architecture, and shipping real software <br>🎲 Fun fact: I started coding with the block programming language Scratch.</p>
+<p align="left">✨ Creating bugs since 2019 <br>🚀 Founder & full-stack developer behind <a href="https://nationsmaten.se">Nationsmaten.se</a> (1,600+ monthly active users) <br>📚 Exploring full-stack web dev, database structure, and AI-assisted prototypes <br>🎯 Goals: Having a solid grasp of systems planning, architecture, and shipping real software <br>🎲 Fun fact: I started coding with the block programming language Scratch.</p>
 
 ###
 
