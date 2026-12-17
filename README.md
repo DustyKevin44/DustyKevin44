@@ -5,7 +5,7 @@
 ### What I've Built
 - 🚀 **[Ordiris](https://ordiris.se)** — Co-founder & Backend Lead. AI-assisted project planning and hackathon hosting platform (`TypeScript`, `Next.js`, `Prisma`, `PostgreSQL/Supabase`, `Gemini API`).
 - 🛡️ **[MAUD-CLI](https://github.com/DustyKevin44/MAUD-CLI)** — Lead Developer & Architect. Two-speed AI agent oversight gateway with `0.24 ms` deterministic rolling state, fail-closed HTTP hooks, and parallel compliance auditors (`TypeScript`, `Next.js 16`, `Claude`, `vLLM`, `Docker`, `Terraform`).
-- 🍽️ **[Nationsmaten](https://nationsmaten.se)** — Founder & Full-Stack Developer. Menu aggregator covering all 13 Uppsala student nations (`1,700+` MAU, `100%` uptime, `PHP`, `JavaScript`, `SQL`).
+- 🍽️ **[Nationsmaten](https://nationsmaten.se)** — Founder & Full-Stack Developer. Menu aggregator covering all 13 Uppsala student nations (`1,700+` MAU, `PHP`, `JavaScript`, `SQL`).
 
 ### Tech Stack
 <div align="left">
