@@ -1,11 +1,11 @@
-<h1 align="left">Hi, I'm Kevin 👋</h1>
+<h1 align="left">Hi, I'm Kevin</h1>
 
-<p align="left">Information Systems student (Minor in Statistics & Databases) at Uppsala University, building full-stack web products and AI agent infrastructure from scratch. </p>
+<p align="left">Information Systems student (Minor in Statistics) at Uppsala University, building full-stack web products and AI agent tooling from scratch.</p>
 
 ### What I've Built
-- 🚀 **[Ordiris](https://ordiris.se)** — Co-founder & Backend Lead. AI-assisted project planning and hackathon hosting platform (`TypeScript`, `Next.js`, `Prisma`, `PostgreSQL/Supabase`, `Gemini API`).
-- 🛡️ **[MAUD-CLI](https://github.com/DustyKevin44/MAUD-CLI)** — Lead Developer & Architect. Two-speed AI agent oversight gateway with `0.24 ms` deterministic rolling state, fail-closed HTTP hooks, and parallel compliance auditors (`TypeScript`, `Next.js 16`, `Claude`, `vLLM`, `Docker`, `Terraform`).
-- 🍽️ **[Nationsmaten](https://nationsmaten.se)** — Founder & Full-Stack Developer. Menu aggregator covering all 13 Uppsala student nations (`1,700+` MAU, `PHP`, `JavaScript`, `SQL`).
+- **[Ordiris](https://ordiris.se)** (Co-founder, Product & Backend Lead): AI-assisted project planning and hackathon hosting platform. Cut live API cost by `89%` and latency by `82%` via retrieval-backed deterministic DAG hydration (`TypeScript`, `Next.js`, `Prisma`, `PostgreSQL`, `Gemini API`). Companion open-source template factory: **[ordiris-generations](https://github.com/DustyKevin44/ordiris-generations)** (`Python`, `vLLM`, `Terraform`, `Pydantic`, `pytest`).
+- **[MAUD](https://github.com/DustyKevin44/MAUD)** (Lead Developer & Architect): Fail-closed AI agent oversight gateway started at the Norrsken Fixathon and extended with a 1,876-case banking benchmark (`96.0%` capture vs. `82.0%` baseline at `>28x` lower cost) plus **[MAUD-CLI](https://github.com/DustyKevin44/MAUD-CLI)** (`TypeScript`, `Next.js 16`, `Claude`, `vLLM`, `Docker`, `Terraform`).
+- **[Nationsmaten](https://nationsmaten.se)** (Founder & Full-Stack Developer): Menu aggregator covering all 13 Uppsala student nations, scaled organically to `1,700+` monthly active users (`PHP`, `JavaScript`, `SQL`).
 
 ### Tech Stack
 <div align="left">
