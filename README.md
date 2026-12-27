@@ -3,7 +3,7 @@
 <p align="left">Information Systems student (Minor in Statistics) at Uppsala University, building full-stack web products and AI agent tooling from scratch.</p>
 
 ### What I've Built
-- **[Ordiris](https://ordiris.se)** (Co-founder, Product & Backend Lead): AI-assisted project planning and hackathon hosting platform. Cut live API cost by `89%` and latency by `82%` via retrieval-backed deterministic DAG hydration (`TypeScript`, `Next.js`, `Prisma`, `PostgreSQL`, `Gemini API`). Companion open-source template factory: **[ordiris-generations](https://github.com/DustyKevin44/ordiris-generations)** (`Python`, `vLLM`, `Terraform`, `Pydantic`, `pytest`).
+- **[Ordiris](https://ordiris.se)** (Co-founder, Product & Backend Lead): AI-assisted project planning and hackathon hosting platform. Cut live API cost by `89%` and latency by `82%` via retrieval-backed deterministic DAG hydration (`TypeScript`, `Next.js`, `Prisma`, `PostgreSQL`, `Gemini API`).
 - **[MAUD](https://github.com/DustyKevin44/MAUD)** (Lead Developer & Architect): Fail-closed AI agent oversight gateway started at the Norrsken Fixathon and extended with a 1,876-case banking benchmark (`96.0%` capture vs. `82.0%` baseline at `>28x` lower cost) plus **[MAUD-CLI](https://github.com/DustyKevin44/MAUD-CLI)** (`TypeScript`, `Next.js 16`, `Claude`, `vLLM`, `Docker`, `Terraform`).
 - **[Nationsmaten](https://nationsmaten.se)** (Founder & Full-Stack Developer): Menu aggregator covering all 13 Uppsala student nations, scaled organically to `1,700+` monthly active users (`PHP`, `JavaScript`, `SQL`).
 
